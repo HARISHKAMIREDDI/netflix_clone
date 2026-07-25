@@ -339,7 +339,7 @@ table td:hover{
 main{
     background-color: black;
 
-    width: 1500px;
+    width: 100vw;
     white-space: nowrap; 
     overflow-x: auto;
     overflow-y: hidden; 
