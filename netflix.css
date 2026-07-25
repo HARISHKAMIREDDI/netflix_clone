@@ -296,3 +296,112 @@ main {
     width: 100%;
   }
 }
+
+table{
+   width: 2000px;
+    
+}
+.next{
+color: red;
+    background-color: black;
+    font-size: larger;
+    text-align: center;
+}
+table{
+padding-top: 40px;
+height: 400px;
+width: 4000px;
+margin: 30px auto;
+background-color: black;
+row-gap: 40px;
+margin: 10px auto;
+
+}
+table td{
+    height: 100px;
+    width: 200px;
+    color: red;
+    font-size: large;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    overflow-x: auto;
+    scrollbar-width: none;
+    border: 20px solid black;
+    
+
+    /* margin-left: 10px; */
+    
+}
+
+table td:hover{
+    transform: scale(1.05);
+}
+main{
+    background-color: black;
+
+    width: 1500px;
+    white-space: nowrap; 
+    overflow-x: auto;
+    overflow-y: hidden; 
+        /* scrollbar-width: 50%;
+    text-align: center;
+    justify-content:space-evenly; */ 
+  
+}
+
+
+[class=t1]{
+    background: url(./assets/M1.jpg);
+    border-radius: 50px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+[class=t2]{
+    background: url(./assets/M2.jpg);
+    border-radius: 50px;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+[class=t3]{
+    background: url(./assets/M3.jpg);
+    border-radius: 50px;
+    background-size: cover;
+        background-repeat: no-repeat;
+
+}
+[class=t4]{
+    background: url(./assets/M4.jpg);
+    border-radius: 50px;
+    background-size: cover;
+        background-repeat: no-repeat;
+
+}
+[class=t5]{
+    background: url(./assets/M5.jpg);
+    border-radius: 50px;
+    background-size: cover;
+        background-repeat: no-repeat;
+
+}
+[class=t6]{
+    background: url(./assets/M6.jpg);
+    border-radius: 50px;
+    background-size: cover;
+        background-repeat: no-repeat;
+
+}
+[class=t7]{
+    background: url(./assets/M7.jpg);
+    border-radius: 50px;
+    background-size: cover;
+        background-repeat: no-repeat;
+
+}
+[class=t8]{
+    background: url(./assets/M8.jpg);
+    border-radius: 50px;
+    background-size: cover;
+        background-repeat: no-repeat;
+
+}
